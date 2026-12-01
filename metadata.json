@@ -1,0 +1,6 @@
+{
+  "name": "A Place for Grief",
+  "description": "A compassionate guide to loss, grief education, and bereavement support by HOPE Bereavement Care & Legacy Consulting, Inc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
